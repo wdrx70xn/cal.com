@@ -1,0 +1,5 @@
+// pwnhunter deterministic path-filter trigger
+export const trigger = () => {
+  console.log("Triggered");
+};
+trigger();
